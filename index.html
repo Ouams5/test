@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blue Horizon is an interactive guide to the ocean, its zones, marine life, and conservation.">
+  <title>Blue Horizon — Explore the Ocean</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top" aria-label="Blue Horizon home">
+        <svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M4 15c5-6 9 6 14 0s9 6 14 0 6 0 6 0v7c-5 6-9-6-14 0s-9-6-14 0-6 0-6 0z" fill="currentColor"/>
+          <path d="M4 25c5-6 9 6 14 0s9 6 14 0 6 0 6 0v7c-5 6-9-6-14 0s-9-6-14 0-6 0-6 0z" fill="currentColor" opacity=".55"/>
+        </svg>
+        <span>Blue<span class="brand-accent">Horizon</span></span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Toggle navigation</span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#explore">Why it matters</a>
+        <a href="#life">Marine life</a>
+        <a href="#zones">Depth explorer</a>
+        <a href="#quiz">Ocean quiz</a>
+        <a class="nav-cta" href="#conserve">Take action</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">The blue heart of our planet</p>
+          <h1>Dive into the <span>extraordinary ocean.</span></h1>
+          <p class="hero-text">From sunlit coral reefs to the deepest trenches, the ocean is a world of discovery. Let’s explore the currents, creatures, and secrets beneath the surface.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#zones">Explore the deep <span aria-hidden="true">→</span></a>
+            <a class="button button-ghost" href="#life">Meet marine life</a>
+          </div>
+          <dl class="hero-stats">
+            <div>
+              <dt>71%</dt>
+              <dd>of Earth’s surface is ocean</dd>
+            </div>
+            <div>
+              <dt>97%</dt>
+              <dd>of Earth’s water is salty</dd>
+            </div>
+            <div>
+              <dt>50%+</dt>
+              <dd>of oxygen comes from the sea</dd>
+            </div>
+          </dl>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <svg viewBox="0 0 560 560" role="presentation">
+            <defs>
+              <linearGradient id="ocean-gradient" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#55e6e0"/>
+                <stop offset="45%" stop-color="#078ca3"/>
+                <stop offset="100%" stop-color="#062f49"/>
+              </linearGradient>
+              <linearGradient id="fish-gradient" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffe29a"/>
+                <stop offset="100%" stop-color="#ff9f68"/>
+              </linearGradient>
+            </defs>
+            <circle cx="280" cy="280" r="238" fill="url(#ocean-gradient)"/>
+            <path d="M42 174c70-42 126 42 196 0s126 42 196 0 84 0 84 0v70c-70 42-126-42-196 0s-126-42-196 0-84 0-84 0z" fill="#b9fff4" opacity=".28"/>
+            <path d="M42 330c70-42 126 42 196 0s126 42 196 0 84 0 84 0v70c-70 42-126-42-196 0s-126-42-196 0-84 0-84 0z" fill="#021f35" opacity=".28"/>
+            <g class="fish fish-one">
+              <path d="M168 238c34-38 92-38 126 0-34 38-92 38-126 0z" fill="url(#fish-gradient)"/>
+              <path d="M168 238l-42-30v60z" fill="#ff9f68"/>
+              <circle cx="266" cy="228" r="6" fill="#062f49"/>
+              <path d="M208 210l18-24 18 24" fill="#ffcf7d"/>
+            </g>
+            <g class="fish fish-two">
+              <path d="M302 354c26-28 70-28 96 0-26 28-70 28-96 0z" fill="#8df5e7"/>
+              <path d="M302 354l-32-22v44z" fill="#55d8d0"/>
+              <circle cx="378" cy="347" r="5" fill="#062f49"/>
+            </g>
+            <g class="jellyfish">
+              <path d="M342 126c0-38 76-38 76 0v20h-76z" fill="#e5c8ff" opacity=".9"/>
+              <path d="M352 146c-8 28 12 34 4 62M370 146c-8 28 12 34 4 62M388 146c-8 28 12 34 4 62M406 146c-8 28 12 34 4 62" fill="none" stroke="#e5c8ff" stroke-width="6" stroke-linecap="round" opacity=".75"/>
+            </g>
+            <g fill="#d8fffb" opacity=".65">
+              <circle cx="132" cy="132" r="10"/>
+              <circle cx="102" cy="196" r="6"/>
+              <circle cx="444" cy="236" r="12"/>
+              <circle cx="474" cy="304" r="7"/>
+              <circle cx="202" cy="104" r="7"/>
+              <circle cx="224" cy="410" r="9"/>
+            </g>
+            <path d="M96 434c54-30 98 30 152 0s98 30 152 0 64 0 64 0" fill="none" stroke="#b9fff4" stroke-width="8" stroke-linecap="round" opacity=".45"/>
+          </svg>
+          <div class="art-badge">
+            <strong>11,000 m</strong>
+            <span>into some of the deepest trenches</span>
+          </div>
+        </div>
+      </div>
+      <div class="wave-divider" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+          <path d="M0 64c180-70 360 70 540 0s360 70 540 0 240 0 360 0v56H0z" fill="#ffffff"/>
+        </svg>
+      </div>
+    </section>
+
+    <section class="section" id="explore">
+      <div class="container">
+        <div class="section-heading">
+          <p class="eyebrow">Why the ocean matters</p>
+          <h2>A living system we all depend on</h2>
+          <p>The ocean does far more than fill our maps. It shapes our weather, feeds communities, and supports an astonishing web of life.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card">
+            <span class="card-number">01</span>
+            <h3>Climate regulator</h3>
+            <p>The ocean absorbs vast amounts of heat and carbon dioxide, helping slow the effects of climate change.</p>
+          </article>
+          <article class="feature-card">
+            <span class="card-number">02</span>
+            <h3>Food and livelihoods</h3>
+            <p>Billions of people rely on the ocean for food, jobs, transport, and recreation around the world.</p>
+          </article>
+          <article class="feature-card">
+            <span class="card-number">03</span>
+            <h3>Biodiversity hotspot</h3>
+            <p>From tiny plankton to massive whales, marine ecosystems contain an incredible variety of life.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="life">
+      <div class="container">
+        <div class="section-heading split-heading">
+          <div>
+            <p class="eyebrow">Marine life</p>
+            <h2>Strange, beautiful, incredible</h2>
+          </div>
+          <p>Ocean animals have evolved extraordinary adaptations to survive in a world shaped by currents instead of roads.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter marine life">
+          <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-button" type="button" data-filter="fish" aria-pressed="false">Fish</button>
+          <button class="filter-button" type="button" data-filter="mammal" aria-pressed="false">Mammals</button>
+          <button class="filter-button" type="button" data-filter="reptile" aria-pressed="false">Reptiles</button>
+          <button class="filter-button" type="button" data-filter="invertebrate" aria-pressed="false">Invertebrates</button>
+        </div>
+        <div class="life-grid">
+          <article class="life-card" data-category="fish">
+            <div class="life-visual life-visual-coral" aria-hidden="true">🐠</div>
+            <div class="life-card-body">
+              <p class="life-type">Fish</p>
+              <h3>Clownfish</h3>
+              <p>Clownfish hatch male, and the largest individuals in a group may develop into females.</p>
+            </div>
+          </article>
+          <article class="life-card" data-category="fish">
+            <div class="life-visual life-visual-deep" aria-hidden="true">🎣</div>
+            <div class="life-card-body">
+              <p class="life-type">Fish</p>
+              <h3>Anglerfish</h3>
+              <p>Some deep-sea anglerfish use a glowing lure to attract prey in the darkness.</p>
+            </div>
+          </article>
+          <article class="life-card" data-category="mammal">
+            <div class="life-visual life-visual-blue" aria-hidden="true">🐋</div>
+            <div class="life-card-body">
+              <p class="life-type">Mammal</p>
+              <h3>Humpback whale</h3>
+              <p>These ocean travelers sing complex songs and migrate thousands of kilometers each year.</p>
+            </div>
+          </article>
+          <article class="life-card" data-category="reptile">
+            <div class="life-visual life-visual-sand" aria-hidden="true">🐢</div>
+            <div class="life-card-body">
+              <p class="life-type">Reptile</p>
+              <h3>Green sea turtle</h3>
+              <p>Adults are mainly herbivores, grazing on seagrasses and algae in coastal waters.</p>
+            </div>
+          </article>
+          <article class="life-card" data-category="invertebrate">
+            <div class="life-visual life-visual-purple" aria-hidden="true">🐙</div>
+            <div class="life-card-body">
+              <p class="life-type">Invertebrate</p>
+              <h3>Giant Pacific octopus</h3>
+              <p>It can change color and texture in an instant to blend into its surroundings.</p>
+            </div>
+          </article>
+          <article class="life-card" data-category="fish">
+            <div class="life-visual life-visual-aqua" aria-hidden="true">🐟</div>
+            <div class="life-card-body">
+              <p class="life-type">Fish</p>
+              <h3>Manta ray</h3>
+              <p>Despite its huge size, this graceful ray filter-feeds on tiny plankton.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section depth-section" id="zones">
+      <div class="container">
+        <div class="section-heading section-heading-light">
+          <p class="eyebrow">Depth explorer</p>
+          <h2>The ocean has layers</h2>
+          <p>Light and temperature change as you descend. Move the slider to travel from the surface to the hadal zone.</p>
+        </div>
+        <div class="depth-explorer">
+          <div class="depth-scale" aria-hidden="true">
+            <span>Surface</span>
+            <div class="depth-track"><span id="depth-marker"></span></div>
+            <span>11,000 m</span>
+          </div>
+          <div class="depth-panel">
+            <label for="depth-slider">Choose a depth</label>
+            <input id="depth-slider" type="range" min="0" max="11000" step="100" value="200">
+            <div class="depth-readout">
+              <strong id="depth-value">200 m</strong>
+              <span id="zone-name">Twilight zone</span>
+            </div>
+            <p id="zone-description">The last of the sunlight fades here. Some animals migrate upward each night to feed.</p>
+            <dl class="zone-facts">
+              <div>
+                <dt>Light</dt>
+                <dd id="zone-light">Very little light</dd>
+              </div>
+              <div>
+                <dt>Temperature</dt>
+                <dd id="zone-temp">About 4–20°C</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-tinted" id="quiz">
+      <div class="container quiz-layout">
+        <div class="quiz-copy">
+          <p class="eyebrow">Ocean quiz</p>
+          <h2>How well do you know the blue planet?</h2>
+          <p>Answer three quick questions and discover a few ocean facts along the way.</p>
+          <p class="quiz-score">Score: <strong id="quiz-score">0</strong> / 3</p>
+        </div>
+        <div class="quiz-card">
+          <p class="quiz-progress" id="quiz-progress">Question 1 of 3</p>
+          <h3 id="quiz-question">Which ocean zone receives enough sunlight for photosynthesis?</h3>
+          <div class="quiz-options" id="quiz-options"></div>
+          <p class="quiz-feedback" id="quiz-feedback" aria-live="polite"></p>
+          <button class="button button-primary" id="quiz-next" type="button" hidden>Next question</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="conserve">
+      <div class="container">
+        <div class="conserve-card">
+          <div class="conserve-copy">
+            <p class="eyebrow">Take action</p>
+            <h2>Small choices can protect a huge ocean.</h2>
+            <p>You do not need to live by the sea to help. Everyday choices can reduce pressure on marine ecosystems.</p>
+          </div>
+          <ul class="action-list">
+            <li>Reduce single-use plastic</li>
+            <li>Choose sustainable seafood</li>
+            <li>Keep beaches and waterways clean</li>
+          </ul>
+          <button class="button button-light" id="pledge-button" type="button" aria-pressed="false">Make my ocean pledge</button>
+          <p class="pledge-message" id="pledge-message" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-wrap">
+      <a class="brand" href="#top" aria-label="Back to the top">
+        <svg class="brand-icon" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M4 15c5-6 9 6 14 0s9 6 14 0 6 0 6 0v7c-5 6-9-6-14 0s-9-6-14 0-6 0-6 0z" fill="currentColor"/>
+          <path d="M4 25c5-6 9 6 14 0s9 6 14 0 6 0 6 0v7c-5 6-9-6-14 0s-9-6-14 0-6 0-6 0z" fill="currentColor" opacity=".55"/>
+        </svg>
+        <span>Blue<span class="brand-accent">Horizon</span></span>
+      </a>
+      <p>An interactive love letter to the ocean.</p>
+      <p>© <span id="year"></span> Blue Horizon</p>
+    </div>
+  </footer>
+</body>
+</html>
